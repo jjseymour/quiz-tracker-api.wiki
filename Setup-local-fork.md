@@ -8,4 +8,4 @@
 5. in your `master` branch, run: `git pull upstream master` to get changes
 6. to push changes, run: `git push origin`
 7. (bonus) to remove any branches on `origin` which are not on your local system, run: `git fetch --prune --all`
-8. (bonus) to remove **all local** branches except `develop`, run: `git branch | grep -v “develop" | xargs git branch -D`
+8. (bonus) to remove **all local** branches except `master`, run: `git branch | grep -v “master" | xargs git branch -D`
